@@ -1,0 +1,33 @@
+2026-02-08 10:47:07,232 - INFO - Created directory: test_backup\2026-02-08_10-47-07\.
+2026-02-08 10:47:07,234 - INFO - Created directory: test_backup\2026-02-08_10-47-07\documents
+2026-02-08 10:47:07,236 - INFO - Created directory: test_backup\2026-02-08_10-47-07\documents\documents
+2026-02-08 10:47:07,239 - INFO - Copied file: test_source\documents\documents\notes.txt \u2192 test_backup\2026-02-08_10-47-07\documents\documents\notes.txt
+2026-02-08 10:47:07,242 - INFO - Copied file: test_source\documents\documents\report.txt \u2192 test_backup\2026-02-08_10-47-07\documents\documents\report.txt
+2026-02-08 10:47:07,244 - INFO - Created directory: test_backup\2026-02-08_10-47-07\documents\images
+2026-02-08 10:47:07,245 - INFO - Copied file: test_source\documents\images\diagram.png \u2192 test_backup\2026-02-08_10-47-07\documents\images\diagram.png
+2026-02-08 10:47:07,249 - INFO - Copied file: test_source\documents\images\photo1.jpg \u2192 test_backup\2026-02-08_10-47-07\documents\images\photo1.jpg
+2026-02-08 10:47:07,250 - INFO - Created directory: test_backup\2026-02-08_10-47-07\documents\misc
+2026-02-08 10:47:07,252 - INFO - Copied file: test_source\documents\misc\readme.md \u2192 test_backup\2026-02-08_10-47-07\documents\misc\readme.md
+2026-02-08 10:47:07,253 - INFO - Backup completed successfully for source: test_source
+2026-02-08 10:49:16,843 - INFO - Created directory: test_backup\2026-02-08_10-49-16\.
+2026-02-08 10:49:16,846 - INFO - Created directory: test_backup\2026-02-08_10-49-16\documents
+2026-02-08 10:49:16,848 - INFO - Created directory: test_backup\2026-02-08_10-49-16\documents\documents
+2026-02-08 10:49:16,851 - INFO - Copied file: test_source\documents\documents\notes.txt \u2192 test_backup\2026-02-08_10-49-16\documents\documents\notes.txt
+2026-02-08 10:49:16,852 - INFO - Copied file: test_source\documents\documents\report.txt \u2192 test_backup\2026-02-08_10-49-16\documents\documents\report.txt
+2026-02-08 10:49:16,853 - INFO - Created directory: test_backup\2026-02-08_10-49-16\documents\images
+2026-02-08 10:49:16,854 - INFO - Copied file: test_source\documents\images\diagram.png \u2192 test_backup\2026-02-08_10-49-16\documents\images\diagram.png
+2026-02-08 10:49:16,855 - INFO - Copied file: test_source\documents\images\photo1.jpg \u2192 test_backup\2026-02-08_10-49-16\documents\images\photo1.jpg
+2026-02-08 10:49:16,856 - INFO - Created directory: test_backup\2026-02-08_10-49-16\documents\misc
+2026-02-08 10:49:16,858 - INFO - Copied file: test_source\documents\misc\readme.md \u2192 test_backup\2026-02-08_10-49-16\documents\misc\readme.md
+2026-02-08 10:49:16,860 - INFO - Backup completed successfully for source: test_source
+2026-02-08 10:49:51,194 - INFO - Created directory: test_backup\2026-02-08_10-49-51\.
+2026-02-08 10:49:51,195 - INFO - Created directory: test_backup\2026-02-08_10-49-51\documents
+2026-02-08 10:49:51,197 - INFO - Created directory: test_backup\2026-02-08_10-49-51\documents\documents
+2026-02-08 10:49:51,203 - INFO - Copied file: test_source\documents\documents\notes.txt \u2192 test_backup\2026-02-08_10-49-51\documents\documents\notes.txt
+2026-02-08 10:49:51,204 - INFO - Copied file: test_source\documents\documents\report.txt \u2192 test_backup\2026-02-08_10-49-51\documents\documents\report.txt
+2026-02-08 10:49:51,206 - INFO - Created directory: test_backup\2026-02-08_10-49-51\documents\images
+2026-02-08 10:49:51,208 - INFO - Copied file: test_source\documents\images\diagram.png \u2192 test_backup\2026-02-08_10-49-51\documents\images\diagram.png
+2026-02-08 10:49:51,209 - INFO - Copied file: test_source\documents\images\photo1.jpg \u2192 test_backup\2026-02-08_10-49-51\documents\images\photo1.jpg
+2026-02-08 10:49:51,211 - INFO - Created directory: test_backup\2026-02-08_10-49-51\documents\misc
+2026-02-08 10:49:51,212 - INFO - Copied file: test_source\documents\misc\readme.md \u2192 test_backup\2026-02-08_10-49-51\documents\misc\readme.md
+2026-02-08 10:49:51,214 - INFO - Backup completed successfully for source: test_source
